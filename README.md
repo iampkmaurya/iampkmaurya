@@ -2,17 +2,17 @@
 
 🚀 Full Stack Developer | Frontend Specialist | Backend Developer  
 
-I am a passionate Full Stack Developer with **5+ years of experience in Frontend development** and **2+ years in Backend development**. I specialize in building scalable, high-performance, and user-friendly web applications.
+I am a passionate Full Stack Developer with **8+ years of experience in Full Stack development** and **2+ years in Backend development**. I specialize in building scalable, high-performance, and user-friendly web applications.
 
 ---
 
 ## 💼 About Me
 
-- 💻 5+ years of experience in Frontend (React ecosystem)
+- 💻 8+ years of experience in Full Stack + (React ecosystem)
 - ⚙️ 2+ years of experience in Backend development
 - 🧠 Strong problem-solving and debugging skills
 - 👨‍💼 Experience leading teams and working in Agile environments
-- 🏥 Worked on healthcare domain applications (enterprise level)
+- 🏥 Worked on healthcare domain applications (enterprise-level)
 - 📈 Focused on clean code, performance, and scalability
 
 <!--
