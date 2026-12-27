@@ -8,7 +8,7 @@ I am a passionate Full Stack Developer with **8+ years of experience in Full Sta
 
 ## 💼 About Me
 
-- 💻 8+ years of experience in Full Stack + (React ecosystem)
+- 💻 9+ years of experience in Full Stack + (React ecosystem)
 - ⚙️ 2+ years of experience in Backend development
 - 🧠 Strong problem-solving and debugging skills
 - 👨‍💼 Experience leading teams and working in Agile environments
